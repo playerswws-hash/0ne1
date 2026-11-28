@@ -1,9 +1,0 @@
-Package: com.user.anitimelite
-Name: AniTimeLite
-Version: 1.1
-Architecture: iphoneos-arm
-Description: GIF digits for the lock screen clock
-Maintainer: user
-Author: user
-Section: Tweaks
-Depends: mobilesubstrate
